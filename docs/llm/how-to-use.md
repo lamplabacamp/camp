@@ -9,6 +9,20 @@
 3. **Давай контекст.** Чем больше AI знает о задаче, тем лучше ответ.
 4. **Проверяй.** AI уверенно пишет неверный код. Тестируй.
 
+## Установка
+
+=== "Python"
+
+    ```bash
+    pip install openai
+    ```
+
+=== "TypeScript"
+
+    ```bash
+    npm install openai
+    ```
+
 ## Как подключиться
 
 === "Python"
@@ -42,6 +56,7 @@
       model: 'deepseek-chat',
       messages: [{ role: 'user', content: 'Hello!' }],
     });
+    console.log(response.choices[0].message.content);
     ```
 
 ## Следи за квотой
