@@ -4,13 +4,24 @@
 
 set -euo pipefail
 
+if [[ $# -eq 0 ]]; then
+  echo "Usage: $0 team1 team2 ..." >&2
+  exit 1
+fi
+
+if ! command -v python3 &>/dev/null; then
+  echo "Error: python3 is required for JSON output" >&2
+  exit 1
+fi
+
 YEAR="26"
 TMPFILE=$(mktemp)
+trap 'rm -f "$TMPFILE"' EXIT
 echo "[]" > "$TMPFILE"
 
 for TEAM_NAME in "$@"; do
   USERNAME="camp${YEAR}-${TEAM_NAME}"
-  PASSWORD=$(openssl rand -base64 12 | tr -d '/+=' | head -c 16)
+  PASSWORD=$(openssl rand -base64 32 | tr -dc 'A-Za-z0-9' | head -c 20)
 
   if id "$USERNAME" &>/dev/null; then
     echo "User $USERNAME already exists, skipping creation" >&2
@@ -31,4 +42,3 @@ PYEOF
 done
 
 cat "$TMPFILE"
-rm "$TMPFILE"

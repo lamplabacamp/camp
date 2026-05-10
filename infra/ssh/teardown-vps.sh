@@ -4,6 +4,11 @@
 
 set -euo pipefail
 
+if [[ $# -eq 0 ]]; then
+  echo "Usage: $0 team1 team2 ..." >&2
+  exit 1
+fi
+
 YEAR="26"
 
 for TEAM_NAME in "$@"; do
