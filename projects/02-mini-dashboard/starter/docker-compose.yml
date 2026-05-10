@@ -1,4 +1,5 @@
-# Стартовый шаблон для дашборда (только frontend).
+# Стартовый шаблон для дашборда (frontend).
+# Добавьте код в текущую директорию — он будет смонтирован в /app.
 services:
   frontend:
     image: node:20-alpine
@@ -7,4 +8,6 @@ services:
     ports:
       - "3000:3000"
     env_file: .env
+    volumes:
+      - .:/app
     restart: unless-stopped

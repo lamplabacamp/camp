@@ -1,8 +1,11 @@
 # Стартовый шаблон для Telegram-бота.
+# Добавьте код в текущую директорию — он будет смонтирован в /app.
 services:
   bot:
     image: node:20-alpine
     working_dir: /app
     command: sh -c "npm install && node index.js"
     env_file: .env
+    volumes:
+      - .:/app
     restart: unless-stopped
