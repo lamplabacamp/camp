@@ -1,6 +1,6 @@
-site_name: LemLabs Camp 2026
+site_name: Lamp Labs Camp 2026
 site_url: https://lamplabacamp.github.io/camp
-site_description: Материалы практики LemLabs 2026
+site_description: Материалы практики Lamp Labs 2026
 
 theme:
   name: material
