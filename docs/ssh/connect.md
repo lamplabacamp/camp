@@ -27,7 +27,7 @@ ssh camp26-team-alpha@95.x.x.x
 passwd
 
 # Посмотри что уже задеплоено
-docker ps
+docker ps    # подробнее о Docker → [Docker основы](../docker/basics.md)
 
 # Посмотри логи
 docker logs <container-name>

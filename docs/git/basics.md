@@ -23,8 +23,13 @@ git commit -m "feat: add login"    # создать snapshot
 
 ### Отправить на GitHub
 ```bash
-git push
+git push                          # если ветка уже привязана к remote
+git push -u origin feat/name      # для новой ветки — первый раз
 ```
+
+!!! tip "Первый push новой ветки"
+    При создании новой ветки первый раз нужно `git push -u origin имя-ветки`.
+    После этого просто `git push`.
 
 ### Получить изменения от команды
 ```bash
@@ -44,3 +49,8 @@ git checkout -b feat/my-feature
 
 !!! tip "Не знаешь что делать?"
     `git status` — твой лучший друг. Запусти его и прочитай что там написано.
+
+## Дальше
+
+- [Workflow команды](workflow.md) — как делать Pull Request
+- [Шпаргалка](cheatsheet.md) — быстрый справочник

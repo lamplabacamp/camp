@@ -20,3 +20,7 @@ docker logs <name>           # логи контейнера
 docker exec -it <name> sh    # зайти внутрь контейнера
 docker restart <name>        # перезапустить
 ```
+
+## Дальше
+
+- [Работа с docker-compose](compose.md) — как деплоить проект
