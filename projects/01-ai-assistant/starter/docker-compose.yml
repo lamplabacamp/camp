@@ -1,5 +1,5 @@
 # Стартовый шаблон для AI-ассистента.
-# Замените образы на свои (ghcr.io/lamp-labs2026/team-N-backend и т.д.)
+# Замените образы на свои (ghcr.io/lamplabacamp/team-N-backend и т.д.)
 # и добавьте код в текущую директорию — он будет смонтирован в /app.
 services:
   backend:

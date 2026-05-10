@@ -10,11 +10,11 @@
 
 ## Шаг 2: GitHub
 
-- [ ] Принял приглашение в org `lamp-labs2026` (проверь email)
-- [ ] Видишь репозиторий своей команды `lamp-labs2026/team-N`
+- [ ] Принял приглашение в org `lamplabacamp` (проверь email)
+- [ ] Видишь репозиторий своей команды `lamplabacamp/team-N`
 - [ ] Склонировал репо локально:
   ```bash
-  git clone https://github.com/lamp-labs2026/<your-team-repo>
+  git clone https://github.com/lamplabacamp/<your-team-repo>
   ```
 
 ## Шаг 3: VPS
