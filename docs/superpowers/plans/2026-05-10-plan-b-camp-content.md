@@ -1,4 +1,4 @@
-# LemLabs Camp Content — Implementation Plan
+# Lamp Labs Camp Content — Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -81,9 +81,9 @@ camp/
 - [ ] **Step 1: Создать `mkdocs.yml`**:
 
 ```yaml
-site_name: LemLabs Camp 2026
+site_name: Lamp Labs Camp 2026
 site_url: https://lamp-labs2026.github.io/camp
-site_description: Материалы практики LemLabs 2026
+site_description: Материалы практики Lamp Labs 2026
 
 theme:
   name: material
@@ -177,9 +177,9 @@ jobs:
 - [ ] **Step 3: Создать `docs/index.md`**:
 
 ```markdown
-# LemLabs Camp 2026
+# Lamp Labs Camp 2026
 
-Добро пожаловать на практику **LemLabs**!
+Добро пожаловать на практику **Lamp Labs**!
 
 Здесь всё, что тебе нужно: гайды, правила, шаблоны проектов.
 
