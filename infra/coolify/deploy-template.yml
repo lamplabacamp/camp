@@ -1,0 +1,10 @@
+# Шаблон для добавления нового проекта команды в Coolify.
+# Замени TEAM_NAME и PORT.
+name: camp26-TEAM_NAME
+services:
+  app:
+    image: ghcr.io/lamp-labs2026/TEAM_NAME:latest
+    ports:
+      - "PORT:PORT"
+    env_file: .env
+    restart: unless-stopped
